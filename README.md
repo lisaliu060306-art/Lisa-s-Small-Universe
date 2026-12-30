@@ -155,9 +155,23 @@ Scroll the home page to fly through the clouds from one painted 3D world to the 
 | 🫙 Skills | Shake a glass jar of skills, or tap one to take it out |
 | 🌊 Connect | Four paper boats lead to my email, GitHub, LinkedIn and Instagram |
 
+Every section also stands at a famous landmark, and the gold **Next** button takes you to another one:
+
+| Section | Landmarks |
+|---|---|
+| Research | Golden Gate Bridge, Sather Tower, Kinderdijk Windmills, Tower Bridge |
+| Art | Mount Fuji, Eiffel Tower, Neuschwanstein Castle, Taj Mahal |
+| Music | Sydney Opera House, Schönbrunn Palace, Venice Grand Canal |
+| Film | Colosseum, Hollywood Sign, Petra |
+| Education | Notre-Dame, Hagia Sophia, Forbidden City and Sagrada Família, inside and out |
+| Skills | Santorini, Easter Island, Ha Long Bay |
+| Connect | Ha Long Bay, Statue of Liberty, Mont-Saint-Michel |
+
+The landmarks are artistic miniatures from Window Seat, and the interiors are imagined.
+
 A golden star hides in every world. Find all eight and look up in the Universe.
 
-The detail pages have worlds too: a chessboard you can play on (Projects), a globe with a pin for each travel photo (Gallery), and a moonlit lotus lake (Journal).
+The detail pages have worlds too: a chessboard you can play on beside Himeji Castle (Projects), a globe with landmarks and a pin for each travel photo (Gallery), and a moonlit lotus lake with Kinkaku-ji and Shanxi's Yingxian Wooden Pagoda (Journal).
 
 ---
 
@@ -185,6 +199,8 @@ npm start
 |---|---|
 | `src/worlds.js` | The worlds and what you can do in them |
 | `src/stage.js` | Skies, water, grass, camera and the little character |
+| `src/landmarks.js`, `src/places.txt` | The landmarks, their places and facts |
+| `src/built.js`, `src/wild.js` | The landmark models from Window Seat |
 | `src/run.js` | Travel between worlds, touch and mouse |
 | `src/ui.js` | Menus, filters, photo window, skill jar |
 | `src/sound.js` | Notes and ambient sound |

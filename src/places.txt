@@ -1,0 +1,47 @@
+Golden Gate Bridge|San Francisco, United States|37.820,-122.478|bridge:s=sus,c=#d0502f|whm|Its colour is called International Orange.|Fog often hides the deck below its towers.
+Sather Tower|Berkeley, United States|37.872,-122.258|camp:c=#e9e2d0,r=#cfc8b6,h=13,clk=1|gfbh|Berkeley students call it the Campanile.|A set of 61 bells plays from the top.
+Kinderdijk Windmills|Netherlands|51.883,4.636|mod:s=mill|gwt|Nineteen windmills once pumped the land dry.|They were built around 1740.
+Tower Bridge|London, England|51.505,-0.075|bridge:s=tower,c=#d8c8a6,d=#5d9cc0|cbw|Its roadway still lifts to let tall ships through.|It opened in 1894.
+Eiffel Tower|Paris, France|48.858,2.294|lat:c=#8a6248|gtbu|Built for the 1889 World's Fair and first meant to stand for only 20 years.|It is repainted by hand about every seven years.
+Mount Fuji|Honshu, Japan|35.361,138.727|mount:h=13,c=#6f82a8,sn=.55,fuji=1|gwl|It is Japan's highest mountain at 3,776 metres.|It last erupted in 1707.
+Neuschwanstein Castle|Bavaria, Germany|47.558,10.750|perch:c=#f1ead9,r=#55688a,h=5,b=fairy|gfm|King Ludwig II built his fairy-tale dream here.|He died before it was finished.
+Taj Mahal|Agra, India|27.175,78.042|mosque:m=4,c=#f7f1e6,d=#f7f1e6,o=1,taj=1|gyu|Shah Jahan built it for his wife Mumtaz Mahal.|The marble changes from pink to white to gold through the day.
+Sydney Opera House|Sydney, Australia|-33.857,151.215|sails|wk|Its shells are covered in over a million tiles.|It opened in 1973, ten years late.
+Schönbrunn Palace|Vienna, Austria|48.185,16.312|pal:c=#efc65e,r=#8c6a55,f=1|gt|It was the summer home of the Habsburgs.|Mozart played here when he was six.
+Venice Grand Canal|Venice, Italy|45.438,12.336|canal:c=#e6a070/#e9cf9c/#d98268/#f1e4cd,r=#c46a48,gon=1|wb|The city stands on more than 100 small islands.|Millions of wooden piles hold up its buildings.
+Colosseum|Rome, Italy|41.890,12.492|colos:c=#dcbd8c,ru=1|cyb|It opened in AD 80 and could hold about 50,000 people.|Lifts and trapdoors were hidden under the arena.
+Hollywood Sign|Los Angeles, United States|34.134,-118.322|mod:s=sign|dph|It first read "Hollywoodland" to sell houses.|Each letter is about 14 metres tall.
+Petra|Jordan|30.322,35.452|cut:s=petra,c=#d98a62|d|Its Treasury was carved from a rose-red cliff.|Visitors reach it through a narrow gorge.
+Notre-Dame de Paris|Paris, France|48.853,2.350|cath:t=2,c=#dccba8,r=#66707c|cbwt|Building began in 1163 and took nearly two centuries.|It reopened in December 2024 after the 2019 fire.
+Hagia Sophia|Istanbul, Türkiye|41.009,28.980|mosque:m=4,c=#d98f70,d=#9fa8a8,tier=1|cbtw|It has been a church, a mosque, a museum and a mosque again.|It was the largest cathedral in the world for centuries.
+Forbidden City|Beijing, China|39.916,116.397|hall:c=#e0a33a,w=14,t=2,wall=#b8453a,gate=1|cj|Twenty-four emperors lived here.|It was closed to ordinary people for about 500 years.
+Sagrada Família|Barcelona, Spain|41.404,2.174|cath:sp=10,c=#d8b27e|cbt|Antoni Gaudí worked on it until his death in 1926.|Its pillars branch like a stone forest.
+Santorini|Oia, Greece|36.462,25.376|vill:c=#fbf8f0,d=#2f62ad,n=28,s=1,wm=1,t=1|i|A huge volcanic eruption shaped the island.|Houses were dug into the cliff to stay cool.
+Easter Island|Rapa Nui, Chile|-27.126,-109.277|statue:s=moai,c=#8a8274|ghw|Nearly 1,000 moai were carved here.|Most of them face inland, watching over the people.
+Ha Long Bay|Quảng Ninh, Vietnam|20.910,107.180|karst:n=18,h=8,c=#7f8f78,sea=1|iw|Nearly 2,000 limestone islands rise from the sea.|Legend says a dragon made them.
+Mont-Saint-Michel|Normandy, France|48.636,-1.511|perch:c=#cbb898,r=#6b6f7a,h=5,b=abbey|i|At high tide the sea can surround the whole island.|An abbey has stood on the rock for over a thousand years.
+Statue of Liberty|New York, United States|40.689,-74.045|statue:s=liberty,c=#7fb5a0|iwk|France gave it to the United States in 1886.|Its copper skin turned green with time.
+Himeji Castle|Himeji, Japan|34.839,134.694|jcas:t=5,c=#f7f4ec,r=#7d868c|gljh|It is called the White Heron Castle.|It survived wars and a big earthquake.
+Kinkaku-ji|Kyoto, Japan|35.039,135.729|jcas:t=3,c=#e3b23c,r=#7a6248,gold=1|gwf|Its top two floors are covered in gold leaf.|It was rebuilt in 1955 after a fire.
+Angkor Wat|Siem Reap, Cambodia|13.412,103.867|prang:n=5,c=#b59a76,wat=1|gpu|It is the largest religious monument in the world.|It was first a Hindu temple, then a Buddhist one.
+West Lake|Hangzhou, China|30.245,120.145|pag:t=5,c=#b8573f,r=#5d5f63,oc=1|wthl|Poets have praised this lake for a thousand years.|Leifeng Pagoda glows above it at sunset.
+Las Vegas Strip|Nevada, United States|36.115,-115.173|sky:s=vegas,c=#e0a860,h=11|cpk|Copies of world landmarks line the street.|It is one of the brightest places seen from space.
+White Temple|Chiang Rai, Thailand|19.824,99.763|hall:c=#fbfaf5,w=7,t=3,wall=#fbfaf5,thai=1|gwt|An artist began building it in 1997.|Glass pieces make it sparkle in the sun.
+Temple of Heaven|Beijing, China|39.882,116.407|hall:rd=1,c=#2f5f9a,t=3,wall=#b8453a|cyj|Emperors prayed here for a good harvest.|The wooden hall was built without nails.
+Great Wall at Mutianyu|Beijing, China|40.432,116.570|wall|gfm|Mutianyu's watchtowers were rebuilt in the Ming dynasty.|All the walls together measure over 21,000 kilometres.
+Burj Khalifa|Dubai, United Arab Emirates|25.197,55.274|sky:s=burj,c=#a9c3cf,h=24|ckpu|At 828 metres it is the tallest building in the world.|Its shape was inspired by a desert flower.
+Louvre Pyramid|Paris, France|48.861,2.336|mod:s=glass|cb|The glass pyramid by I. M. Pei opened in 1989.|The palace behind it began as a fortress in the 12th century.
+Tokyo Tower|Tokyo, Japan|35.659,139.745|lat:c=#e0573a,h=16|ckl|It was inspired by the Eiffel Tower and is a little taller.|It opened in 1958.
+Space Needle|Seattle, United States|47.620,-122.349|sky:s=needle,c=#f0ebdf,h=13,sau=1|gkw|It was built for the 1962 World's Fair.|A glass floor turns slowly at the top.
+Potala Palace|Lhasa, China|29.658,91.117|perch:c=#f4eee2/#a8443a,r=#d9a840,h=5,b=potala|dm|It was the winter home of the Dalai Lamas.|It has more than 1,000 rooms.
+Great Pyramid of Giza|Giza, Egypt|29.979,31.134|pyr:n=3,c=#e0b878,sphinx=1|dp|It was the tallest building on Earth for about 3,800 years.|It holds about 2.3 million blocks.
+Christ the Redeemer|Rio de Janeiro, Brazil|-22.952,-43.211|statue:s=christ,c=#e9e4d6,hill=1|gfwm|The statue is 30 metres tall with arms 28 metres wide.|Lightning hits it several times a year.
+Chichén Itzá|Yucatán, Mexico|20.683,-88.569|step:l=9,c=#d6c8a6,top=1|gf|At the equinox a snake of shadow slides down the steps.|The pyramid works as a calendar with 365 steps.
+Machu Picchu|Peru|-13.163,-72.545|ter:s=machu,c=#c9c0a4|gmf|The Inca built it high in the Andes around 1450.|Its stones fit so well that no mortar was needed.
+Saint Basil's Cathedral|Moscow, Russia|55.753,37.623|onion:n=9,c=#c05a3e,d=#3f8f6a/#e0a83a/#3f78b0/#c8453a/#e8e0c8,tent=1|cb|Ivan the Terrible ordered it in the 1550s.|Each dome has its own colour and pattern.
+Big Ben|London, England|51.501,-0.125|camp:c=#d9b46e,r=#59636b,clk=1,h=11,hall=1|cbw|Big Ben is really the name of the great bell inside.|The clock tower was finished in 1859.
+Karnak Temple|Luxor, Egypt|25.719,32.657|ruin:c=#ddb478,n=16,tall=1,ob=1|dpa|Its great hall has 134 giant columns.|Pharaohs added to it for about 2,000 years.
+Djenné Mosque|Djenné, Mali|13.905,-4.555|mud:s=djenne,c=#c9925c|da|It is the largest mud-brick building in the world.|The whole town replasters it at a yearly festival.
+Borobudur|Java, Indonesia|-7.608,110.204|stupa:c=#8f8778,ter=1|gfmp|It is the largest Buddhist temple in the world.|72 bell-shaped stupas circle the top.
+Avenue of the Baobabs|Morondava, Madagascar|-20.251,44.419|grove:s=baobab|dt|Some of these trees are hundreds of years old.|Local people call the baobab "mother of the forest".
+Yingxian Wooden Pagoda|Shanxi, China|39.565,113.182|pag:t=5,c=#a8644a,r=#6a625c,oc=1|gt|It was built in 1056, during the Liao dynasty.|It is the oldest fully wooden pagoda still standing in China.
