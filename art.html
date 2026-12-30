@@ -1,8 +1,17 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Lisa Liu · art + illustration ✦ portfolio</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600&amp;family=Caveat:wght@400..700&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/><link href="immersive-pages.css" rel="stylesheet"/></head><body class="immersive-page-body page-art"><div class="page-sky"></div><div class="page-grain"></div><div aria-hidden="true" class="page-particles"></div><header class="immersive-topbar"><a class="page-brand" href="index.html">Lisa Liu ✦</a><nav aria-label="Site navigation" class="page-nav"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html">Art</a><a href="music.html">Music</a><a href="skills.html">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a></nav><div class="page-actions"><a href="Lisa-Liu-CV.pdf" target="_blank">CV ↗</a><button id="pageLive" type="button">◎ Live</button></div></header><main class="immersive-main" data-format-pass="v15"><div class="page-hero"><div class="page-kicker">Lisa Liu · science × art × story</div><h1>Art &amp; Illustration</h1><p>My visual work moves between editorial illustration, digital design, landscapes, portraits, and sketchbook experiments.</p></div><section class="legacy-content">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Lisa Liu · art + illustration ✦ portfolio</title>
+<link rel="preload" href="assets/fonts/cormorant-garamond-600-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/icons/css/all.min.css">
+<link rel="stylesheet" href="universe.css">
+</head>
+<body class="inner page-art" data-world="2">
+<header class="topbar"><a class="brand" href="index.html">Lisa Liu ✦</a><nav class="page-nav" aria-label="Pages"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html" aria-current="page">Art</a><a href="music.html">Music</a><a href="skills.html">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a></nav><div class="acts"><a href="Lisa-Liu-CV.pdf" target="_blank" rel="noopener">CV</a><button id="sound" type="button" aria-pressed="false"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> <span>Sound</span></button></div></header>
+<div class="progress" aria-hidden="true"></div>
+<main>
+<div class="stage"><div class="page-title"><h1>Art &amp; Illustration</h1><p>My visual work moves between editorial illustration, digital design, landscapes, portraits, and sketchbook experiments.</p></div><p id="say" role="status" aria-live="polite"></p><div id="tools" role="toolbar" aria-label="Things to do in this world"></div></div>
+<section class="sheet"><div class="legacy-content">
 
 <!-- Featured Art Card  -->
-<div class="art-card" onclick="window.open('https://www.dailycal.org/', '_blank')" style="cursor: pointer; background: white; border-radius: 30px; padding: 1.8rem; border-left: 8px solid #ff6b6b; margin-bottom: 2rem; display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
+<div class="art-card" data-href="https://www.dailycal.org/" style="cursor: pointer; background: white; border-radius: 30px; padding: 1.8rem; border-left: 8px solid #ff6b6b; margin-bottom: 2rem; display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
 <img alt="DC Logo" src="https://bloximages.chicago2.vip.townnews.com/dailycal.org/content/tncms/custom/image/95937f45-e5e2-4922-8f40-f91bb0a4d824.png?resize=600%2C315" style="width: 100%; max-width: 300px; height: auto; min-height: 200px; object-fit: cover; border-radius: 20px;"/>
 <div style="flex: 1; min-width: 250px;">
 <h2 style="color: #054a47; margin-bottom: 0.5rem;">The Daily Californian</h2>
@@ -18,7 +27,7 @@
 <!-- Art Grid -->
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;">
 <!-- Portfolio Card -->
-<div class="art-card" onclick="window.open('https://drive.google.com/drive/folders/1-Dr3PRprQrZzKF76tb07MZlhTnDh-kWO', '_blank')" style="cursor: pointer; background: white; border-radius: 30px; padding: 1.5rem; border-left: 8px solid #ff6b6b;">
+<div class="art-card" data-href="https://drive.google.com/drive/folders/1-Dr3PRprQrZzKF76tb07MZlhTnDh-kWO" style="cursor: pointer; background: white; border-radius: 30px; padding: 1.5rem; border-left: 8px solid #ff6b6b;">
 <img alt="Design Portfolio" src="https://mondo.com/wp-content/smush-webp/2022/09/Graphic-Designer-Job-Description-Salary-Career-Path-2022.jpg.webp" style="width: 100%; height: 200px; object-fit: cover; border-radius: 20px; margin-bottom: 1rem;"/>
 <h3>Full Design Portfolio</h3>
 <p>Complete collection of illustrations, digital art, and design work. Editorial pieces, brand visuals.</p>
@@ -80,5 +89,8 @@
 </div>
 </div>
 <!-- Footer -->
-</section></main><footer class="immersive-footer"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home · C for CV · M for music</span></footer><div class="page-progress"></div><script src="immersive-pages.js"></script></body></html>
-<script src="spotify-player.js"></script>
+</div></section>
+</main>
+<footer class="foot"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home, C for CV, M for music</span></footer>
+<script src="assets/universe.js" defer></script><script src="spotify-player.js" defer></script>
+</body></html>

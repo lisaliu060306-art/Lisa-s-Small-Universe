@@ -140,40 +140,55 @@ The gallery includes memories from:
 
 ---
 
-## ✦ Interactive Features
+## ✦ Eight Worlds You Can Play In
 
-This version of the website includes several interactive elements:
+Scroll the home page to fly through the clouds from one painted 3D world to the next.
 
-- 🌌 Cinematic scrolling scenes
-- ✦ Interactive navigation
-- 🧪 Research environments
-- 🎬 Interactive Film playground
-- 🎵 Music player
-- 🫙 Interactive Skill Jar
-- 🦋 Animated visual elements
-- 🌿 Interactive environments
-- 📸 Travel gallery
-- ✍️ Journal and writing sections
-- 📱 Responsive layouts for different screen sizes
+| World | What you can do |
+|---|---|
+| 🌌 Universe | Tap a planet to travel to it, spin my little planet, send a comet |
+| 🔬 Research | Send a gust through the wind turbines, shake a tower and watch its damped motion drawn live |
+| 🎨 Art | Paint on the easel. Every stroke plants a flower of that color. Save your painting |
+| 🎵 Music | Play the keyboard floating on a night lake. Each note sends up a lantern |
+| 🎬 Film | Change the set on a little stage: Laboratory, Garden, Night Sky or Ocean |
+| 📚 Education | Light eight subjects in a hall of stained glass and watch them connect |
+| 🫙 Skills | Shake a glass jar of skills, or tap one to take it out |
+| 🌊 Connect | Four paper boats lead to my email, GitHub, LinkedIn and Instagram |
 
-The website is intentionally designed to feel exploratory.
+A golden star hides in every world. Find all eight and look up in the Universe.
 
-**You don't just read about my work — you explore it.**
+The detail pages have worlds too: a chessboard you can play on (Projects), a globe with a pin for each travel photo (Gallery), and a moonlit lotus lake (Journal).
 
 ---
 
 ## 🛠️ Built With
 
-The website is primarily built with:
-
-- HTML5
-- CSS3
-- JavaScript
-- Canvas
-- Responsive Web Design
+- HTML5, CSS3 and JavaScript
+- [three.js](https://threejs.org) and custom shaders for the painted film look, shared with my project [Window Seat](https://github.com/lisaliu060306-art/window-seat)
+- Web Audio for the notes and ambient sound
 - GitHub Pages
 
-The interactive scenes are built with custom JavaScript and CSS rather than relying on large external 3D frameworks.
+There are no 3D model files. Every world is drawn by code.
+
+### Change something
+
+- **Words, links and photos:** edit the `.html` files directly.
+- **Colors and layout:** edit `universe.css`.
+- **The 3D worlds:** edit the files in `src/`, then run these commands and commit the new `assets/universe.js`. You need [Node.js](https://nodejs.org) 20 or newer.
+
+```bash
+npm install
+npm start
+```
+
+| File | Job |
+|---|---|
+| `src/worlds.js` | The worlds and what you can do in them |
+| `src/stage.js` | Skies, water, grass, camera and the little character |
+| `src/run.js` | Travel between worlds, touch and mouse |
+| `src/ui.js` | Menus, filters, photo window, skill jar |
+| `src/sound.js` | Notes and ambient sound |
+| `src/engine.js`, `src/cine.js`, `src/kit.js`, `src/inside.js` | The painting engine from Window Seat |
 
 ---
 

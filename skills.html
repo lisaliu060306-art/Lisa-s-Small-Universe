@@ -1,7 +1,16 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Lisa Liu · skills ✦ portfolio</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600&amp;family=Caveat:wght@400..700&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/><link href="immersive-pages.css" rel="stylesheet"/></head><body class="immersive-page-body page-skills"><div class="page-sky"></div><div class="page-grain"></div><div aria-hidden="true" class="page-particles"></div><header class="immersive-topbar"><a class="page-brand" href="index.html">Lisa Liu ✦</a><nav aria-label="Site navigation" class="page-nav"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html">Art</a><a href="music.html">Music</a><a href="skills.html">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a></nav><div class="page-actions"><a href="Lisa-Liu-CV.pdf" target="_blank">CV ↗</a><button id="pageLive" type="button">◎ Live</button></div></header><main class="immersive-main" data-format-pass="final-rebuild"><div class="page-hero"><div class="page-kicker">Lisa Liu · science × art × story</div><h1>Skills</h1></div><section class="legacy-content">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Lisa Liu · skills ✦ portfolio</title>
+<link rel="preload" href="assets/fonts/cormorant-garamond-600-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/icons/css/all.min.css">
+<link rel="stylesheet" href="universe.css">
+</head>
+<body class="inner page-skills" data-world="6">
+<header class="topbar"><a class="brand" href="index.html">Lisa Liu ✦</a><nav class="page-nav" aria-label="Pages"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html">Art</a><a href="music.html">Music</a><a href="skills.html" aria-current="page">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a></nav><div class="acts"><a href="Lisa-Liu-CV.pdf" target="_blank" rel="noopener">CV</a><button id="sound" type="button" aria-pressed="false"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> <span>Sound</span></button></div></header>
+<div class="progress" aria-hidden="true"></div>
+<main>
+<div class="stage"><div class="page-title"><h1>Skills</h1></div><p id="say" role="status" aria-live="polite"></p><div id="tools" role="toolbar" aria-label="Things to do in this world"></div></div>
+<section class="sheet"><div class="legacy-content">
 
-<div class="section-title" style="flex-wrap: wrap;"><i class="fa-regular fa-object-group"></i> TECH &amp; ART SKILLS</div>
+<div class="section-title" style="flex-wrap: wrap;"><i class="fa-regular fa-object-group"></i> Tech &amp; art skills</div>
 <div class="skill-ecosystem" style="background: white; padding: 1.5rem; border-radius: 30px;">
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;">
 <div>
@@ -62,92 +71,15 @@
 </div>
 <div class="jar-stats">
 <span><span id="collectedCount">0</span> / <span id="totalSkills">0</span> Collected</span>
-<button class="reset-jar-btn" onclick="resetJar()"><i class="fa-solid fa-rotate-left"></i> Empty Jar</button>
+<button class="reset-jar-btn" type="button"><i class="fa-solid fa-rotate-left"></i> Empty Jar</button>
 </div>
 </div>
 </div>
 </div>
 <!-- Website Footer -->
-<div style="text-align: center; font-family: 'Caveat', cursive; font-size: 1.2rem; color: #4ecdc4; margin-top: 2rem; padding: 1rem 1rem 2rem; border-top: 1px solid rgba(78, 205, 196, 0.3); width: 100%;">
-        ✦ Website designed with 🫧 by Lisa Liu ✦
-      </div>
 
-</section></main><footer class="immersive-footer"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home · C for CV · M for music</span></footer><div class="page-progress"></div><script src="immersive-pages.js"></script>
-<script>
-
-    document.addEventListener('DOMContentLoaded', function() {
-      const skills = document.querySelectorAll('.skill');
-      const jar = document.getElementById('skillJar');
-      const jarContent = document.getElementById('jarContent');
-      const collectedSpan = document.getElementById('collectedCount');
-      const totalSpan = document.getElementById('totalSkills');
-      const liquid = document.querySelector('.jar-liquid');
-      
-      let collectedSkills = [];
-      totalSpan.textContent = skills.length;
-      
-      skills.forEach(skill => {
-        skill.setAttribute('draggable', 'true');
-        skill.addEventListener('dragstart', function(e) {
-          e.dataTransfer.setData('text/plain', this.textContent.trim());
-          this.style.opacity = '0.5';
-        });
-        skill.addEventListener('dragend', function(e) {
-          this.style.opacity = '1';
-        });
-      });
-      
-      jar.addEventListener('dragover', function(e) {
-        e.preventDefault();
-        this.style.transform = 'scale(1.05)';
-        this.style.borderColor = '#ffd700';
-      });
-      
-      jar.addEventListener('dragleave', function(e) {
-        this.style.transform = '';
-        this.style.borderColor = '#00a9a4';
-      });
-      
-      jar.addEventListener('drop', function(e) {
-        e.preventDefault();
-        this.style.transform = '';
-        
-        const skillName = e.dataTransfer.getData('text/plain').trim();
-        
-        if (!collectedSkills.includes(skillName)) {
-          collectedSkills.push(skillName);
-          
-          const skillBadge = document.createElement('span');
-          skillBadge.className = 'collected-skill';
-          skillBadge.textContent = skillName;
-          jarContent.appendChild(skillBadge);
-          
-          collectedSpan.textContent = collectedSkills.length;
-          
-          const percentage = (collectedSkills.length / skills.length) * 100;
-          liquid.style.height = percentage + '%';
-          
-          const placeholder = jarContent.querySelector('.jar-placeholder');
-          if (placeholder) placeholder.remove();
-          
-          const original = Array.from(skills).find(s => s.textContent.trim() === skillName);
-          if (original) {
-            original.style.display = 'none';
-          }
-        }
-        this.style.borderColor = '#00a9a4';
-      });
-      
-      window.resetJar = function() {
-        collectedSkills = [];
-        jarContent.innerHTML = '<span class="jar-placeholder">✨ drag skills here ✨</span>';
-        collectedSpan.textContent = '0';
-        liquid.style.height = '0%';
-        skills.forEach(skill => {
-          skill.style.display = 'inline-block';
-        });
-      };
-    });
-  <script src="spotify-player.js"></script>
-</script>
+</div></section>
+</main>
+<footer class="foot"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home, C for CV, M for music</span></footer>
+<script src="assets/universe.js" defer></script><script src="spotify-player.js" defer></script>
 </body></html>

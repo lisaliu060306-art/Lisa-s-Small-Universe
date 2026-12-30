@@ -1,15 +1,24 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Lisa Liu · journal ✦ portfolio</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600&amp;family=Caveat:wght@400..700&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/><link href="immersive-pages.css" rel="stylesheet"/></head><body class="immersive-page-body page-journal"><div class="page-sky"></div><div class="page-grain"></div><div aria-hidden="true" class="page-particles"></div><header class="immersive-topbar"><a class="page-brand" href="index.html">Lisa Liu ✦</a><nav aria-label="Site navigation" class="page-nav"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html">Art</a><a href="music.html">Music</a><a href="skills.html">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a></nav><div class="page-actions"><a href="Lisa-Liu-CV.pdf" target="_blank">CV ↗</a><button id="pageLive" type="button">◎ Live</button></div></header><main class="immersive-main" data-format-pass="final-rebuild"><div class="page-hero"><div class="page-kicker">Lisa Liu · science × art × story</div><h1>Journal</h1></div><section class="legacy-content">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Lisa Liu · journal ✦ portfolio</title>
+<link rel="preload" href="assets/fonts/cormorant-garamond-600-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/icons/css/all.min.css">
+<link rel="stylesheet" href="universe.css">
+</head>
+<body class="inner page-journal" data-world="10">
+<header class="topbar"><a class="brand" href="index.html">Lisa Liu ✦</a><nav class="page-nav" aria-label="Pages"><a href="index.html">Universe</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="art.html">Art</a><a href="music.html">Music</a><a href="skills.html">Skills</a><a href="teaching.html">Teaching</a><a href="gallery.html">Gallery</a><a href="journal.html" aria-current="page">Journal</a></nav><div class="acts"><a href="Lisa-Liu-CV.pdf" target="_blank" rel="noopener">CV</a><button id="sound" type="button" aria-pressed="false"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> <span>Sound</span></button></div></header>
+<div class="progress" aria-hidden="true"></div>
+<main>
+<div class="stage"><div class="page-title"><h1>Journal</h1></div><p id="say" role="status" aria-live="polite"></p><div id="tools" role="toolbar" aria-label="Things to do in this world"></div></div>
+<section class="sheet"><div class="legacy-content">
 
-<div class="section-title" style="flex-wrap: wrap;"><i class="fa-regular fa-pen-to-square"></i> MY JOURNAL</div>
+<div class="section-title" style="flex-wrap: wrap;"><i class="fa-regular fa-pen-to-square"></i> My journal</div>
 <!-- Journal Categories -->
-<div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
-<span class="filter-badge active" onclick="filterJournal('all')">All Posts</span>
-<span class="filter-badge" onclick="filterJournal('reflection')">Reflections</span>
-<span class="filter-badge" onclick="filterJournal('travel')">Travel</span>
-<span class="filter-badge" onclick="filterJournal('personal')">Personal</span>
-<span class="filter-badge" onclick="filterJournal('mindset')">Mindset</span>
-<span class="filter-badge" onclick="filterJournal('growth')">Growth</span>
+<div class="filters" role="group" aria-label="Filter">
+<button type="button" class="chip" data-filter="all" aria-pressed="true">All Posts</button>
+<button type="button" class="chip" data-filter="reflection" aria-pressed="false">Reflections</button>
+<button type="button" class="chip" data-filter="travel" aria-pressed="false">Travel</button>
+<button type="button" class="chip" data-filter="personal" aria-pressed="false">Personal</button>
+<button type="button" class="chip" data-filter="mindset" aria-pressed="false">Mindset</button>
+<button type="button" class="chip" data-filter="growth" aria-pressed="false">Growth</button>
 </div>
 <!-- Journal Entries  -->
 <div class="journal-grid" id="journalEntries">
@@ -24,7 +33,7 @@
 <a class="read-more" href="https://medium.com/@lisaliu20060306/fate-wandering-ef4ead4a6b6f" style="color: #00605f;">Read full entry →</a>
 </div>
 <div class="journal-entry" data-tags="reflection mindset life">
-<div class="journal-date">Feburary 10, 2026</div>
+<div class="journal-date">February 10, 2026</div>
 <h3>The Warmth That We Carry</h3>
 <p>Sometimes, I feel like a spectator in this world. I am not lost; I am simply walking a path different from most...</p>
 <div class="journal-tags">
@@ -76,7 +85,7 @@
 <div class="journal-entry" data-tags="growth fantasy reflection">
 <div class="journal-date">April 23, 2025</div>
 <h3>Towards The Endless Sea</h3>
-<p>I dreamed of a sea beyod the edge,<br/>no crashing waves, no jagged stone...</p>
+<p>I dreamed of a sea beyond the edge,<br/>no crashing waves, no jagged stone...</p>
 <div class="journal-tags">
 <span class="journal-tag">growth</span>
 <span class="journal-tag">fantasy</span>
@@ -84,7 +93,7 @@
 <a class="read-more" href="#" style="color: #00605f;">Read full poem →</a>
 </div>
 <div class="journal-entry" data-tags="growth fantasy reflection">
-<div class="journal-date">Feburary 6, 2025</div>
+<div class="journal-date">February 6, 2025</div>
 <h3>When Green Whispers Fade</h3>
 <p>Beneath mountains of silent debris,<br/>a lone watcher traces stars, <br/>carrying a fragile green spark...</p>
 <div class="journal-tags">
@@ -122,38 +131,9 @@
 <i class="fa-regular fa-pen-to-square"></i> Thoughts on film, music, and life
         </p>
 </div>
-<div style="text-align: center; font-family: 'Caveat', cursive; font-size: 1.2rem; color: #4ecdc4; margin-top: 2rem; padding: 1rem 1rem 2rem; border-top: 1px solid rgba(78, 205, 196, 0.3); width: 100%;">
-        ✦ Website designed with 🫧 by Lisa Liu ✦
-      </div>
 
-</section></main><footer class="immersive-footer"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home · C for CV · M for music</span></footer><div class="page-progress"></div><script src="immersive-pages.js"></script>
-<script>
-
-    function filterJournal(category) {
-      const entries = document.querySelectorAll('.journal-entry');
-      const filters = document.querySelectorAll('.filter-badge');
-      
-      filters.forEach(filter => {
-        filter.classList.remove('active');
-        if (filter.textContent.toLowerCase().includes(category) || 
-            (category === 'all' && filter.textContent.includes('All'))) {
-          filter.classList.add('active');
-        }
-      });
-      
-      // Filter entries
-      entries.forEach(entry => {
-        const tags = entry.dataset.tags || '';
-        
-        if (category === 'all') {
-          entry.style.display = 'block';
-        } else if (tags.includes(category)) {
-          entry.style.display = 'block';
-        } else {
-          entry.style.display = 'none';
-        }
-      });
-    }
-  <script src="spotify-player.js"></script>
-</script>
+</div></section>
+</main>
+<footer class="foot"><span>✦ Website designed with 🫧 by Lisa Liu ✦</span><span>Press H for home, C for CV, M for music</span></footer>
+<script src="assets/universe.js" defer></script><script src="spotify-player.js" defer></script>
 </body></html>
