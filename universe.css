@@ -44,6 +44,7 @@ em{font-style:normal}.t{color:var(--teal)}.c{color:var(--coral)}.g{color:var(--g
 .tip{position:fixed;left:0;top:0;z-index:25;pointer-events:none;background:var(--cream);color:var(--ink);font-weight:700;font-size:16px;padding:5px 12px;border-radius:14px}
 .free .copy,.free .page-title,.free.free .home::before{opacity:0;pointer-events:none}.free body{overflow:hidden}.free body::before,.free .stage::before{opacity:0!important}.free #world{touch-action:none}
 /* detail pages */
+[data-world="8"] .inner .stage::before{background:radial-gradient(70% 95% at 0 100%,#061822e0 0,#0618229c 45%,#06182200 100%)}
 .inner .topbar{transition:background .3s}.scrolled .inner .topbar{background:#0a2836}
 .inner .stage{position:relative;height:88vh;height:88svh;pointer-events:none}.inner .stage>*{pointer-events:auto}.inner .stage::before{position:absolute;background:linear-gradient(0deg,#061822d9 0,#06182280 30%,#06182200 62%);pointer-events:none}
 .page-title,.inner #tools,.inner #say{z-index:2}.page-title{position:absolute;left:var(--x);bottom:44px;width:min(560px,44vw);transition:opacity .4s}.page-title h1{font-size:clamp(58px,7.4vw,124px);line-height:.88}.page-title p{margin:18px 0 0;text-shadow:0 1px 8px #061822}
